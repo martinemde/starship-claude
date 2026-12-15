@@ -1,0 +1,15 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "github>martinemde/renovate-config#v1.1.0"
+  ],
+  "packageRules": [
+    {
+      "description": "Keep dependency updates review-only until CI coverage and branch protection are reviewed.",
+      "matchPackageNames": [
+        "*"
+      ],
+      "automerge": false
+    }
+  ]
+}
