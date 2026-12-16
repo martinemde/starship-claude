@@ -11,5 +11,8 @@
       ],
       "automerge": false
     }
-  ]
+  ],
+  "vulnerabilityAlerts": {
+    "automerge": false
+  }
 }
